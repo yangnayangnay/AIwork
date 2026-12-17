@@ -1,0 +1,277 @@
+{
+  "epochs": 1800,
+  "updates": 237500,
+  "validation_total_per_group": 2000,
+  "verified": [
+    {
+      "group": 0,
+      "validation_correct": 1711,
+      "confusion_matrix_cat_dog": [
+        [
+          887,
+          113
+        ],
+        [
+          176,
+          824
+        ]
+      ],
+      "weights_sha256": "4a7f9e37c9053ca2fd01e348f38633a8512f7007c21022d4aa3f8bb9e80bfde2"
+    },
+    {
+      "group": 1,
+      "validation_correct": 1696,
+      "confusion_matrix_cat_dog": [
+        [
+          872,
+          128
+        ],
+        [
+          176,
+          824
+        ]
+      ],
+      "weights_sha256": "18263248a731a24a3a7cc2d55a949f373f8a5eed0d95edd47aa2ddd3026a59ec"
+    },
+    {
+      "group": 2,
+      "validation_correct": 1000,
+      "confusion_matrix_cat_dog": [
+        [
+          1000,
+          0
+        ],
+        [
+          1000,
+          0
+        ]
+      ],
+      "weights_sha256": "c8afe93eedbe96ab8b227cde300088d6c3f7e8b5c4eb83f34632b312761a20df"
+    },
+    {
+      "group": 3,
+      "validation_correct": 1726,
+      "confusion_matrix_cat_dog": [
+        [
+          843,
+          157
+        ],
+        [
+          117,
+          883
+        ]
+      ],
+      "weights_sha256": "4afbc733efcfd0b0d86d17fb7e57782cbef9f70c879ed23920654ae27086d48d"
+    },
+    {
+      "group": 4,
+      "validation_correct": 1280,
+      "confusion_matrix_cat_dog": [
+        [
+          598,
+          402
+        ],
+        [
+          318,
+          682
+        ]
+      ],
+      "weights_sha256": "ab8d287e15177ec8b76335eb82715a54aa712b98f1bf8bcf364c0f6684831ea4"
+    },
+    {
+      "group": 5,
+      "validation_correct": 1741,
+      "confusion_matrix_cat_dog": [
+        [
+          880,
+          120
+        ],
+        [
+          139,
+          861
+        ]
+      ],
+      "weights_sha256": "460d4467a5ebe2d3a5cf1b2e5bda7c444ad28fe6c397b9f289b73422ae1b60f1"
+    },
+    {
+      "group": 6,
+      "validation_correct": 1768,
+      "confusion_matrix_cat_dog": [
+        [
+          937,
+          63
+        ],
+        [
+          169,
+          831
+        ]
+      ],
+      "weights_sha256": "36dba007252141943a54f07fe9a55de9e7fd5525d41d9875d8c4726bed61366f"
+    },
+    {
+      "group": 7,
+      "validation_correct": 1078,
+      "confusion_matrix_cat_dog": [
+        [
+          183,
+          817
+        ],
+        [
+          105,
+          895
+        ]
+      ],
+      "weights_sha256": "7187d2283851a940bf2fac83a20d12fea0624ec8dca1ec19d12541ae79edbd24"
+    },
+    {
+      "group": 8,
+      "validation_correct": 1729,
+      "confusion_matrix_cat_dog": [
+        [
+          855,
+          145
+        ],
+        [
+          126,
+          874
+        ]
+      ],
+      "weights_sha256": "472a631050e9754da1fe80d7850696ea423236bbd0fe7688f85f280b0235d1b4"
+    },
+    {
+      "group": 9,
+      "validation_correct": 1712,
+      "confusion_matrix_cat_dog": [
+        [
+          857,
+          143
+        ],
+        [
+          145,
+          855
+        ]
+      ],
+      "weights_sha256": "b9b7b0fb2d5de11dac8c49347c9004ace8fadea6d472b22b9c288b88c20d85f1"
+    },
+    {
+      "group": 10,
+      "validation_correct": 1707,
+      "confusion_matrix_cat_dog": [
+        [
+          843,
+          157
+        ],
+        [
+          136,
+          864
+        ]
+      ],
+      "weights_sha256": "48111b9263085587d9ef927776fa4e60fe67c5667153c47c06c9ebe4c5e76a8a"
+    },
+    {
+      "group": 11,
+      "validation_correct": 1702,
+      "confusion_matrix_cat_dog": [
+        [
+          855,
+          145
+        ],
+        [
+          153,
+          847
+        ]
+      ],
+      "weights_sha256": "0239c2ce909d90899c365a7e0e3dbb8535fa04de3e916a6da5f51b4915eca8ed"
+    },
+    {
+      "group": 12,
+      "validation_correct": 1735,
+      "confusion_matrix_cat_dog": [
+        [
+          867,
+          133
+        ],
+        [
+          132,
+          868
+        ]
+      ],
+      "weights_sha256": "f064ac52123cf235ac1fe5d5a4ecb0119dc8abcc3fb079ffdaf3743000b6d186"
+    },
+    {
+      "group": 13,
+      "validation_correct": 1748,
+      "confusion_matrix_cat_dog": [
+        [
+          890,
+          110
+        ],
+        [
+          142,
+          858
+        ]
+      ],
+      "weights_sha256": "35b5d33773e26fc92417f6e83ffd204ff09af7b1f8ae6f87af0523fea89097b7"
+    },
+    {
+      "group": 14,
+      "validation_correct": 1794,
+      "confusion_matrix_cat_dog": [
+        [
+          945,
+          55
+        ],
+        [
+          151,
+          849
+        ]
+      ],
+      "weights_sha256": "a95c6ce607fc6ac788816bb0b1c8368d8805d314c37223f6308b88db9524e17b"
+    },
+    {
+      "group": 15,
+      "validation_correct": 1791,
+      "confusion_matrix_cat_dog": [
+        [
+          922,
+          78
+        ],
+        [
+          131,
+          869
+        ]
+      ],
+      "weights_sha256": "bb38bb2da974e6cee1b1d6b283c89d6b07fd496858f31fbf1edb02562040c908"
+    },
+    {
+      "group": 16,
+      "validation_correct": 1769,
+      "confusion_matrix_cat_dog": [
+        [
+          891,
+          109
+        ],
+        [
+          122,
+          878
+        ]
+      ],
+      "weights_sha256": "ea746226539b95e211f9652b56400a5b41905576034aefe32b681a490bccc7e5"
+    },
+    {
+      "group": 17,
+      "validation_correct": 1624,
+      "confusion_matrix_cat_dog": [
+        [
+          800,
+          200
+        ],
+        [
+          176,
+          824
+        ]
+      ],
+      "weights_sha256": "5785b29c274a0861cb8a0b775d938e3d6d2014e4bf9c57f2efdd6a191cd3d80b"
+    }
+  ]
+}

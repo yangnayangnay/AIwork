@@ -1,0 +1,59 @@
+{
+  "config": {
+    "model": "VGG-11",
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "activation": "ReLU",
+    "batch_norm": false,
+    "batch_size": 64,
+    "head_width": 512,
+    "dropout": 0.5,
+    "weight_decay": 0.0,
+    "label_smoothing": 0.0,
+    "initialization": "random",
+    "frozen_stages": 0,
+    "seed": 42,
+    "validation_batch_size": 64,
+    "loss": "CrossEntropyLoss",
+    "dtype": "float32",
+    "feature_size": 32,
+    "group": 0,
+    "python_version": "3.7.4",
+    "numpy_version": "1.21.6",
+    "paddle_version": "2.2.2",
+    "device": "gpu:0",
+    "gpu_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "split_sha256": "1f9f9ee95aeaac8f9d7f35f4a3eea04579ea05f2e55e341732360e58b57d42bf",
+    "split_sizes": {
+      "train": 8000,
+      "val": 2000,
+      "test": 2000
+    },
+    "label_map": "cat=0, dog=1",
+    "trainable_params": 9746818
+  },
+  "status": "completed",
+  "completed_epochs": 100,
+  "best_epoch": 83,
+  "validation_correct": 1711,
+  "validation_total": 2000,
+  "validation_accuracy": 0.8555,
+  "confusion_matrix_cat_dog": [
+    [
+      887,
+      113
+    ],
+    [
+      176,
+      824
+    ]
+  ],
+  "last_validation_accuracy": 0.8485,
+  "last_validation_correct": 1697,
+  "train_seconds": 949.2653770219997,
+  "optimizer_updates": 12500,
+  "single_image_forward_median_ms": 5.169955000042137,
+  "log_path": "epoch_log.json",
+  "best_weights": "best.pdparams",
+  "checkpoint": "last.pdckpt"
+}

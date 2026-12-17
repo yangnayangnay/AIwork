@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "depth": 18,
+    "activation": "relu",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "seed": 42,
+    "initial_epochs": 20
+  },
+  "experiments": {
+    "0": {},
+    "1": {"learning_rate": 0.0003},
+    "2": {"learning_rate": 0.003},
+    "3": {"activation": "meta-acon"},
+    "4": {"depth": 34},
+    "5": {"activation": "meta-acon","learning_rate": 0.003},
+    "6": {"cutout_size": 16},
+    "7": {"depth": 34, "activation": "meta-acon"},
+    "8": {"depth": 34, "cutout_size": 16}
+  }
+}

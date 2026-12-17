@@ -1,0 +1,26 @@
+{
+  "experiment": "4",
+  "epoch": 82,
+  "split": "val",
+  "device": "gpu:0",
+  "paddle_version": "3.3.1",
+  "split_sha256": "1f9f9ee95aeaac8f9d7f35f4a3eea04579ea05f2e55e341732360e58b57d42bf",
+  "confusion_matrix_labels": [
+    "cat",
+    "dog"
+  ],
+  "accuracy": 0.916,
+  "correct": 1832,
+  "total": 2000,
+  "confusion_matrix": [
+    [
+      929,
+      71
+    ],
+    [
+      97,
+      903
+    ]
+  ],
+  "matches_training_log": true
+}

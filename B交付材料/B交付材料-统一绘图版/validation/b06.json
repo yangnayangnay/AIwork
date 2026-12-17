@@ -1,0 +1,26 @@
+{
+  "group": 6,
+  "split": "val",
+  "device": "gpu:0",
+  "paddle": "3.3.1",
+  "best_epoch": 99,
+  "correct": 1768,
+  "total": 2000,
+  "accuracy": 0.884,
+  "confusion_matrix_cat_dog": [
+    [
+      937,
+      63
+    ],
+    [
+      169,
+      831
+    ]
+  ],
+  "matches_training_log": true,
+  "first_val_image_label": 1,
+  "first_val_image_probabilities_cat_dog": [
+    4.7030507306504966e-35,
+    1.0
+  ]
+}
