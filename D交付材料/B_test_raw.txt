@@ -1,0 +1,31 @@
+python.exe : 信息: 用提供的模式无法找到文件。
+所在位置 D:\AI\代码\D交付材料\run_pretty.ps1:30 字符: 9
++ $braw = & python run.py --split test 2>&1
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (信息: 用提供的模式无法找到文件。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\21209\AppData\Local\Programs\Python\Python313\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:
+712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download 
+and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+{
+  "split": "test",
+  "correct": 1861,
+  "total": 2000,
+  "accuracy": 0.9305,
+  "confusion_matrix_cat_dog": [
+    [
+      924,
+      76
+    ],
+    [
+      63,
+      937
+    ]
+  ],
+  "views": 1,
+  "device": "cpu",
+  "paddle_version": "3.3.1"
+}
+

@@ -1,0 +1,37 @@
+python.exe : 信息: 用提供的模式无法找到文件。
+所在位置 D:\AI\代码\D交付材料\run_pretty.ps1:40 字符: 9
++ $craw = & python .\src\evaluate_resnet_checkpoint.py --log ".\logs\re ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (信息: 用提供的模式无法找到文件。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+C:\Users\21209\AppData\Local\Programs\Python\Python313\Lib\site-packages\paddle\utils\cpp_extension\extension_utils.py:
+712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download 
+and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+{
+  "experiment": "4",
+  "epoch": 82,
+  "split": "test",
+  "device": "cpu",
+  "paddle_version": "3.3.1",
+  "split_sha256": "1f9f9ee95aeaac8f9d7f35f4a3eea04579ea05f2e55e341732360e58b57d42bf",
+  "confusion_matrix_labels": [
+    "cat",
+    "dog"
+  ],
+  "accuracy": 0.9125,
+  "correct": 1825,
+  "total": 2000,
+  "confusion_matrix": [
+    [
+      926,
+      74
+    ],
+    [
+      101,
+      899
+    ]
+  ]
+}
+
