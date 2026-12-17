@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "initial_learning_rate": 5e-05,
+  "schedule": "cosine to 0.05 × initial learning rate",
+  "mixing": "cutmix",
+  "ema_decay_per_8_updates": 0.97,
+  "optimizer": "AdamW",
+  "weight_decay": 0.01,
+  "batch_norm": true,
+  "train_batch_size": 64,
+  "val_batch_size": 64,
+  "feature_size": 96,
+  "paddle_version": "3.3.1",
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "split_sha256": "1f9f9ee95aeaac8f9d7f35f4a3eea04579ea05f2e55e341732360e58b57d42bf",
+  "planned_epochs": 24,
+  "initial_weights": "runs\\group3_finetune_64_imagenet\\best.pdparams",
+  "mixing_probability": 0.25,
+  "mixing_alpha": 1.0
+}

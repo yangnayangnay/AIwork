@@ -1,0 +1,32 @@
+{
+  "validation": {
+    "split": "val",
+    "correct": 1879,
+    "total": 2000,
+    "accuracy": 0.9395,
+    "confusion_matrix_cat_dog": [
+      [
+        941,
+        59
+      ],
+      [
+        62,
+        938
+      ]
+    ],
+    "matches_training_log": true,
+    "views": 1,
+    "device": "gpu:0",
+    "paddle_version": "3.3.1"
+  },
+  "example_prediction": {
+    "predicted": "dog",
+    "probabilities": {
+      "cat": 0.0012380699627101421,
+      "dog": 0.9987618923187256
+    },
+    "views": 1,
+    "device": "cpu",
+    "paddle_version": "3.3.1"
+  }
+}

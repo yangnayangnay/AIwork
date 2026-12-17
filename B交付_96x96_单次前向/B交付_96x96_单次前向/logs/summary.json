@@ -1,0 +1,20 @@
+{
+  "completed_epochs": 24,
+  "best_epoch": 8,
+  "validation_correct": 1879,
+  "validation_total": 2000,
+  "validation_accuracy": 0.9395,
+  "confusion_matrix_cat_dog": [
+    [
+      941,
+      59
+    ],
+    [
+      62,
+      938
+    ]
+  ],
+  "optimizer_updates": 3000,
+  "train_seconds": 268.54070010004216,
+  "best_weights": "best.pdparams"
+}

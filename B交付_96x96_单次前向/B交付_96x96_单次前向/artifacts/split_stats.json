@@ -1,0 +1,59 @@
+{
+  "data_source": "data/cifar-10-python.tar.gz",
+  "seed": 42,
+  "label_map": {
+    "3_cifar_cat": 0,
+    "5_cifar_dog": 1
+  },
+  "class_names": {
+    "0": "cat",
+    "1": "dog"
+  },
+  "image_shape_hwc": [
+    32,
+    32,
+    3
+  ],
+  "split_rule": "official CIFAR-10 test set kept as final test; validation carved out of official train with 1000 images per class",
+  "raw_cifar10": {
+    "train_total": 50000,
+    "test_total": 10000
+  },
+  "splits": {
+    "train": {
+      "cat": 4000,
+      "dog": 4000,
+      "total": 8000
+    },
+    "val": {
+      "cat": 1000,
+      "dog": 1000,
+      "total": 2000
+    },
+    "test": {
+      "cat": 1000,
+      "dog": 1000,
+      "total": 2000
+    }
+  },
+  "mini_batch": {
+    "cat": 16,
+    "dog": 16,
+    "total": 32
+  },
+  "artifacts": {
+    "splits": "artifacts/cifar10_catdog_splits.npz",
+    "mini_batch": "artifacts/mini_batch.npz",
+    "stats": "artifacts/split_stats.json"
+  },
+  "sample_images": [
+    "artifacts/samples/cat_0.png",
+    "artifacts/samples/cat_1.png",
+    "artifacts/samples/cat_2.png",
+    "artifacts/samples/cat_3.png",
+    "artifacts/samples/dog_0.png",
+    "artifacts/samples/dog_1.png",
+    "artifacts/samples/dog_2.png",
+    "artifacts/samples/dog_3.png"
+  ]
+}
